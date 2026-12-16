@@ -20,6 +20,7 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-pink.svg?color_snake=#e07a9e&color_dots=#fdecf2,#fbd3e0,#f8b4cb,#f08fb0,#e06b95
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
