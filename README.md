@@ -44,10 +44,6 @@
   <img src="https://streak-stats.demolab.com?user=dellsnw&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dellsnw&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
 ### 📌 Project pilihan
 
 | Project | Tentang |
