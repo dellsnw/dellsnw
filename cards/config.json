@@ -1,0 +1,40 @@
+{
+  "username": "dellsnw",
+  "name": "DELL",
+  "role": "Web & Mobile Developer",
+  "about": "Flutter, Vue, dan eksperimen kamera",
+  "location": "Bandung, Indonesia",
+  "stack": [
+    ["flutter", "Flutter"], ["dart", "Dart"], ["vuedotjs", "Vue.js"],
+    ["javascript", "JavaScript"], ["typescript", "TypeScript"], ["python", "Python"],
+    ["opencv", "OpenCV"], ["mediapipe", "MediaPipe"], ["php", "PHP"],
+    ["mysql", "MySQL"], ["html5", "HTML5"], ["css", "CSS"]
+  ],
+  "ignore_languages": ["C++", "C", "CMake", "Swift", "Kotlin", "Objective-C"],
+  "projects": [
+    {
+      "repo": "project_magang_aplikasi_stunting", "title": "TumbuhKu",
+      "log": "ship: TumbuhKu, aplikasi pantau tumbuh kembang anak",
+      "text": ["Aplikasi mobile untuk memantau tumbuh", "kembang anak dan mencegah stunting."],
+      "tags": ["Flutter", "Mobile"], "language": "Dart"
+    },
+    {
+      "repo": "puzzlephobooth", "title": "PuzzleCam",
+      "log": "ship: PuzzleCam, photobooth puzzle pakai gestur",
+      "text": ["Photobooth di browser: foto jadi puzzle", "3x3 yang disusun pakai gestur tangan."],
+      "tags": ["MediaPipe", "Browser"], "language": "JavaScript"
+    },
+    {
+      "repo": "fotokitablurr", "title": "fotokitablurr",
+      "log": "build: efek blur kamera dengan pose dua jari",
+      "text": ["Layar jadi blur saat kedua tangan", "berpose dua jari di depan webcam."],
+      "tags": ["OpenCV", "MediaPipe"], "language": "Python"
+    },
+    {
+      "repo": "ecommerce-vue", "title": "ecommerce-vue",
+      "log": "build: halaman produk toko online dengan Vue 3",
+      "text": ["Halaman produk toko online yang", "dibuat dengan Vue 3."],
+      "tags": ["Vue 3", "Web"], "language": "Vue"
+    }
+  ]
+}
